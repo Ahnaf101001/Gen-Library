@@ -1,26 +1,14 @@
-import { useContext } from 'react';
-import { AuthContext } from '../authproviders/AuthProvider';
-import { Navigate } from 'react-router-dom';
-import PropTypes from 'prop-types';
+import { Navigate, Outlet, useLocation } from "react-router-dom";
+import { useAuth } from "../authproviders/AuthContext";
+import PageSpinner from "../components/PageSpinner";
 
-const PrivateRoute = ({ children }) => {
+const PrivateRoute = () => {
+    const { user, loading } = useAuth();
+    const location = useLocation();
 
-    const { user, loading } = useContext(AuthContext);
-
-    if(loading){
-        return <span className="loading loading-bars loading-lg text-orange-500"></span>
-    }
-
-    if (user) {
-        return children;
-    }
-
-
-    return <Navigate to='/login'></Navigate>;
+    if (loading) return <PageSpinner />;
+    if (!user) return <Navigate to="/login" replace state={{ from: location.pathname + location.search }} />;
+    return <Outlet />;
 };
 
 export default PrivateRoute;
-
-PrivateRoute.propTypes = {
-    children: PropTypes.node,
-}

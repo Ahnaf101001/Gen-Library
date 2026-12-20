@@ -1,76 +1,69 @@
-import { GithubAuthProvider, GoogleAuthProvider, createUserWithEmailAndPassword, onAuthStateChanged, signInWithEmailAndPassword, signInWithPopup, signOut } from "firebase/auth";
-import { createContext, useEffect, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
+import PropTypes from "prop-types";
+import {
+    GithubAuthProvider, GoogleAuthProvider, createUserWithEmailAndPassword, onAuthStateChanged,
+    signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile,
+} from "firebase/auth";
 import auth from "../firebase/firebase.config";
-import PropTypes from 'prop-types';
+import { api } from "../lib/api";
+import { AuthContext } from "./AuthContext";
 
-export const AuthContext = createContext(null);
+const toUser = ({ uid, email, displayName, photoURL }) => ({ uid, email, displayName, photoURL });
 
-const googleProvider = new GoogleAuthProvider();
-
-const githubProvider = new GithubAuthProvider();
+const withAuth = action => (auth
+    ? action()
+    : Promise.reject(Object.assign(new Error("Firebase is not configured"), { code: "auth/not-configured" })));
 
 const AuthProvider = ({ children }) => {
-
     const [user, setUser] = useState(null);
-    const [loading, setLoading] = useState(true);
-
-    const createUser = (email, password) => {
-        setLoading(true);
-        return createUserWithEmailAndPassword(auth, email, password);
-    }
-
-    const signInUser = (email, password) => {
-        setLoading(true);
-        return signInWithEmailAndPassword(auth, email, password);
-    }
-
-    const signInWithGoogle = () => {
-        setLoading(true);
-        return signInWithPopup(auth, googleProvider);
-    }
-
-    const signInWithGithub = () => {
-        setLoading(true);
-        return signInWithPopup(auth, githubProvider);
-    }
-
-    const logOut = () => {
-        setLoading(true);
-        return signOut(auth);
-    }
+    const [loading, setLoading] = useState(Boolean(auth));
+    const [access, setAccess] = useState(null);
 
     useEffect(() => {
-        const unSubscribe = onAuthStateChanged(auth, currentUser => {
-            console.log("The Current USer In The Auth Provider = ", currentUser);
-            setUser(currentUser);
+        if (!auth) return undefined;
+        return onAuthStateChanged(auth, current => {
+            setUser(current ? toUser(current) : null);
             setLoading(false);
         });
+    }, []);
 
-        return () => {
-            unSubscribe();
-        }
+    // The server decides who is an admin, so the role always comes from there.
+    // If it can't be reached, forms stay usable and the server still checks them.
+    const uid = user?.uid;
+    useEffect(() => {
+        setAccess(null);
+        if (!uid) return undefined;
+        let active = true;
+        api("/me").then(
+            data => active && setAccess(data),
+            () => active && setAccess({ role: null, canManage: true, canDelete: false }),
+        );
+        return () => { active = false; };
+    }, [uid]);
 
-    }, [])
+    const createUser = useCallback((email, password, displayName, photoURL) => withAuth(async () => {
+        const { user: created } = await createUserWithEmailAndPassword(auth, email, password);
+        // The account exists at this point, so a failed profile update is not fatal.
+        await updateProfile(created, { displayName, photoURL: photoURL || null }).catch(console.error);
+        setUser(toUser(created));
+    }), []);
 
-    const authInfo = {
+    const value = useMemo(() => ({
         user,
         loading,
+        access,
         createUser,
-        signInUser,
-        signInWithGoogle,
-        signInWithGithub,
-        logOut
-    }
+        signInUser: (email, password) => withAuth(() => signInWithEmailAndPassword(auth, email, password)),
+        signInWithGoogle: () => withAuth(() => signInWithPopup(auth, new GoogleAuthProvider())),
+        signInWithGithub: () => withAuth(() => signInWithPopup(auth, new GithubAuthProvider())),
+        logOut: () => withAuth(() => signOut(auth)),
+    }), [user, loading, access, createUser]);
 
-    return (
-        <AuthContext.Provider value={authInfo}>
-            {children}
-        </AuthContext.Provider>
-    );
+    return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 };
-
-export default AuthProvider;
 
 AuthProvider.propTypes = {
     children: PropTypes.node,
-}
+};
+
+export default AuthProvider;

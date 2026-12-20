@@ -1,0 +1,14 @@
+[build]
+  base = "gen-library-client-main"
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # Firebase web settings are public by design and always appear in the bundle.
+  SECRETS_SCAN_OMIT_KEYS = "VITE_API_URL,VITE_apiKey,VITE_authDomain,VITE_projectId,VITE_storageBucket,VITE_messagingSenderId,VITE_appId"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

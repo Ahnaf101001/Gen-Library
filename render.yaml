@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: genlibrary-server
+    runtime: node
+    plan: free
+    region: ohio
+    branch: main
+    rootDir: gen-library-server-main
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: FIREBASE_PROJECT_ID
+        value: gen-library
+      - key: DB_USER
+        sync: false
+      - key: DB_PASS
+        sync: false
+      - key: ADMIN_EMAILS
+        sync: false

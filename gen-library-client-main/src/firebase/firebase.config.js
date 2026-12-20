@@ -1,10 +1,6 @@
-// Import the functions you need from the SDKs you need
 import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
-// TODO: Add SDKs for Firebase products that you want to use
-// https://firebase.google.com/docs/web/setup#available-libraries
 
-// Your web app's Firebase configuration
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_apiKey,
   authDomain: import.meta.env.VITE_authDomain,
@@ -14,8 +10,13 @@ const firebaseConfig = {
   appId: import.meta.env.VITE_appId,
 };
 
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
+// Without these values Firebase throws on load and the whole site goes blank.
+// A null auth keeps public pages working and lets login explain the problem.
+const isConfigured = Boolean(firebaseConfig.apiKey && firebaseConfig.authDomain && firebaseConfig.projectId);
+if (!isConfigured) {
+  console.error("Firebase is not configured. Set the VITE_* variables listed in .env.example and rebuild.");
+}
+
+const auth = isConfigured ? getAuth(initializeApp(firebaseConfig)) : null;
 
 export default auth;
