@@ -1,0 +1,42 @@
+[
+    {
+        "image": "https://i.ibb.co/GTGKhxr/odyssey.jpg",
+        "name": "The Odyssey",
+        "quantity": 150,
+        "author": "Homer",
+        "category": "Epic Poetry",
+        "description": "An ancient Greek epic poem attributed to Homer. It is one of the oldest surviving works of literature, covering the journey of Odysseus after the fall of Troy.",
+        "rating": 4,
+        "text": "The Odyssey recounts the adventures of Odysseus as he tries to return home after the Trojan War. Faced with numerous challenges and obstacles, Odysseus displays cunning and bravery in his quest to reunite with his family."
+    },
+    {
+        "image": "https://i.ibb.co/M18bpDj/The-Art-of-War.jpg",
+        "name": "The Art of War",
+        "quantity": 100,
+        "author": "Sun Tzu",
+        "category": "Military Strategy",
+        "description": "A Chinese military treatise written during the 5th century BC. It is attributed to the ancient Chinese military strategist Sun Tzu.",
+        "rating": 5,
+        "text": "The Art of War is widely regarded as a classic of military strategy. It emphasizes the importance of knowing one's enemy, planning carefully, and adapting tactics to the circumstances."
+    },
+    {
+        "image": "https://i.ibb.co/8bvr6Lr/1984.png",
+        "name": "1984",
+        "quantity": 200,
+        "author": "George Orwell",
+        "category": "Dystopian Fiction",
+        "description": "A dystopian social science fiction novel by George Orwell, set in a totalitarian regime.",
+        "rating": 5,
+        "text": "1984 portrays a society controlled by a totalitarian government, where individuality and independent thought are suppressed. It explores themes of surveillance, propaganda, and the manipulation of truth."
+    },
+    {
+        "image": "https://i.ibb.co/SsG2R8j/The-Diary-of-a-Young-Girl.jpg",
+        "name": "The Diary of a Young Girl",
+        "quantity": 120,
+        "author": "Anne Frank",
+        "category": "Autobiography",
+        "description": "The diary of Anne Frank, a Jewish girl who hid from the Nazis during World War II.",
+        "rating": 4,
+        "text": "The Diary of a Young Girl offers a poignant and personal account of life during the Holocaust. Anne Frank's diary provides insights into the human experience amidst the horrors of war and persecution."
+    }
+]

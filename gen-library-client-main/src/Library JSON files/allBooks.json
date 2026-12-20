@@ -1,0 +1,162 @@
+[
+    {
+        "image": "https://i.ibb.co/GTGKhxr/odyssey.jpg",
+        "name": "The Odyssey",
+        "quantity": 150,
+        "author": "Homer",
+        "category": "Epic Poetry",
+        "description": "An ancient Greek epic poem attributed to Homer. It is one of the oldest surviving works of literature, covering the journey of Odysseus after the fall of Troy.",
+        "rating": 4,
+        "text": "The Odyssey recounts the adventures of Odysseus as he tries to return home after the Trojan War. Faced with numerous challenges and obstacles, Odysseus displays cunning and bravery in his quest to reunite with his family."
+    },
+    {
+        "image": "https://i.ibb.co/M18bpDj/The-Art-of-War.jpg",
+        "name": "The Art of War",
+        "quantity": 100,
+        "author": "Sun Tzu",
+        "category": "Military Strategy",
+        "description": "A Chinese military treatise written during the 5th century BC. It is attributed to the ancient Chinese military strategist Sun Tzu.",
+        "rating": 5,
+        "text": "The Art of War is widely regarded as a classic of military strategy. It emphasizes the importance of knowing one's enemy, planning carefully, and adapting tactics to the circumstances."
+    },
+    {
+        "image": "https://i.ibb.co/8bvr6Lr/1984.png",
+        "name": "1984",
+        "quantity": 280,
+        "author": "George Orwell",
+        "category": "Dystopian Fiction / Sci-Fi",
+        "description": "A dystopian social science fiction novel by George Orwell, set in a totalitarian regime.",
+        "rating": 5,
+        "text": "1984 portrays a society controlled by a totalitarian government, where individuality and independent thought are suppressed. It explores themes of surveillance, propaganda, and the manipulation of truth."
+    },
+    {
+        "image": "https://i.ibb.co/SsG2R8j/The-Diary-of-a-Young-Girl.jpg",
+        "name": "The Diary of a Young Girl",
+        "quantity": 120,
+        "author": "Anne Frank",
+        "category": "Autobiography",
+        "description": "The diary of Anne Frank, a Jewish girl who hid from the Nazis during World War II.",
+        "rating": 4,
+        "text": "The Diary of a Young Girl offers a poignant and personal account of life during the Holocaust. Anne Frank's diary provides insights into the human experience amidst the horrors of war and persecution."
+    },
+    {
+        "image": "https://i.ibb.co/R6s4bwt/One-Piece.jpg",
+        "name": "One Piece",
+        "quantity": 100,
+        "author": "Eiichiro Oda",
+        "category": "Adventure",
+        "description": "Follow the adventures of Monkey D. Luffy and his pirate crew as they search for the ultimate treasure, the One Piece, in order to become the Pirate King.",
+        "rating": 4.8,
+        "text": "One Piece is one of the best-selling manga series of all time, known for its rich world-building, diverse cast of characters, and epic story arcs."
+    },
+    {
+        "image": "https://i.ibb.co/1rSzFnJ/Dragon-Ball.jpg",
+        "name": "Dragon Ball",
+        "quantity": 80,
+        "author": "Akira Toriyama",
+        "category": "Action",
+        "description": "Join Goku and his friends as they embark on adventures to find the Dragon Balls, powerful artifacts that can grant any wish, while facing powerful foes along the way.",
+        "rating": 4.5,
+        "text": "Dragon Ball is a seminal manga and anime series that has had a huge influence on popular culture worldwide, known for its iconic characters and memorable battles."
+    },
+    {
+        "image": "https://i.ibb.co/JFTqmtr/Naruto.jpg",
+        "name": "Naruto",
+        "quantity": 120,
+        "author": "Masashi Kishimoto",
+        "category": "Fantasy",
+        "description": "Follow the journey of Naruto Uzumaki, a young ninja with dreams of becoming the strongest ninja and leader of his village, as he faces challenges and foes on his path to greatness.",
+        "rating": 4.7,
+        "text": "Naruto is a beloved manga series that has captured the hearts of fans around the world with its compelling storylines, well-developed characters, and themes of friendship and perseverance."
+    },
+    {
+        "image": "https://i.ibb.co/SPF40SW/Bleach.png",
+        "name": "Bleach",
+        "quantity": 90,
+        "author": "Tite Kubo",
+        "category": "Supernatural",
+        "description": "Follow Ichigo Kurosaki, a teenager with the ability to see ghosts, as he becomes a Soul Reaper and battles evil spirits known as Hollows, while uncovering dark secrets about the spirit world.",
+        "rating": 4.6,
+        "text": "Bleach is a popular manga series known for its unique blend of action, supernatural elements, and intricate plot twists, keeping readers hooked with its thrilling battles and mysteries."
+    },
+    {
+        "image": "https://i.ibb.co/MkfYcvC/The-Great-Gatsby.jpg",
+        "name": "The Great Gatsby",
+        "quantity": 100,
+        "author": "F. Scott Fitzgerald",
+        "category": "Novel",
+        "description": "A classic novel depicting the Jazz Age in America.",
+        "rating": 4,
+        "text": "The Great Gatsby is a classic novel by F. Scott Fitzgerald, set in the roaring twenties. It follows the mysterious and wealthy Jay Gatsby's pursuit of Daisy Buchanan, exploring themes of love, wealth, and the American Dream."
+    },
+    {
+        "image": "https://i.ibb.co/8bvr6Lr/1984.png",
+        "name": "1984",
+        "quantity": 80,
+        "author": "George Orwell",
+        "category": "Sci-Fi / Dystopian Fiction",
+        "description": "A dystopian novel depicting a totalitarian regime.",
+        "rating": 5,
+        "text": "1984, written by George Orwell, presents a bleak vision of a future society ruled by a totalitarian government. It explores themes of surveillance, propaganda, and the erosion of individual freedom."
+    },
+    {
+        "image": "https://i.ibb.co/8mqjgMp/The-Catcher-in-the-Rye.jpg",
+        "name": "The Catcher in the Rye",
+        "quantity": 120,
+        "author": "J.D. Salinger",
+        "category": "Novel",
+        "description": "A coming-of-age novel set in the 1950s.",
+        "rating": 4,
+        "text": "The Catcher in the Rye, authored by J.D. Salinger, is a classic coming-of-age novel that follows Holden Caulfield's journey through New York City after being expelled from prep school. It explores themes of innocence, identity, and alienation."
+    },
+    {
+        "image": "https://i.ibb.co/fHGmD3G/To-Kill-a-Mockingbird.jpg",
+        "name": "To Kill a Mockingbird",
+        "quantity": 90,
+        "author": "Harper Lee",
+        "category": "Novel",
+        "description": "A powerful story of racial injustice and moral growth.",
+        "rating": 5,
+        "text": "To Kill a Mockingbird, written by Harper Lee, is a powerful novel set in the American South during the 1930s. Through the eyes of young Scout Finch, it explores themes of racial injustice, moral growth, and the loss of innocence."
+    },
+    {
+        "image": "https://i.ibb.co/Np9dFDz/The-Hitchhiker-s-Guide-to-the-Galaxy.jpg",
+        "name": "The Hitchhiker's Guide to the Galaxy",
+        "quantity": 100,
+        "author": "Douglas Adams",
+        "category": "Sci-Fi",
+        "description": "A comedic science fiction series follows the misadventures of Arthur Dent, an unwitting human who is rescued from Earth's destruction by an alien named Ford Prefect.",
+        "rating": 4,
+        "text": "In the beginning, the universe was created. This has made a lot of people very angry and been widely regarded as a bad move."
+    },
+    {
+        "image": "https://i.ibb.co/1ZmZYDr/Dune.jpg",
+        "name": "Dune",
+        "quantity": 150,
+        "author": "Frank Herbert",
+        "category": "Sci-Fi",
+        "description": "Set in the distant future amidst a feudal interstellar society, the story follows Paul Atreides as he and his family accept control of the desert planet Arrakis.",
+        "rating": 5,
+        "text": "Fear is the mind-killer. Fear is the little-death that brings total obliteration."
+    },
+    {
+        "image": "https://i.ibb.co/PTsJcNL/Neuromancer.jpg",
+        "name": "Neuromancer",
+        "quantity": 80,
+        "author": "William Gibson",
+        "category": "Sci-Fi",
+        "description": "A seminal cyberpunk novel that tells the story of Case, a washed-up computer hacker hired by a mysterious employer for one last job.",
+        "rating": 4,
+        "text": "The sky above the port was the color of television, tuned to a dead channel."
+    },
+    {
+        "image": "https://i.ibb.co/zQyVwvz/Foundation.jpg",
+        "name": "Foundation",
+        "quantity": 120,
+        "author": "Isaac Asimov",
+        "category": "Sci-Fi",
+        "description": "The first book in the Foundation series, which follows mathematician Hari Seldon as he predicts the fall of the Galactic Empire and establishes a plan to shorten the period of chaos to 1,000 years.",
+        "rating": 4,
+        "text": "Violence is the last refuge of the incompetent."
+    }
+]

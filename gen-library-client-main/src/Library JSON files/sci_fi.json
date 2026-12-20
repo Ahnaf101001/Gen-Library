@@ -1,0 +1,42 @@
+[
+    {
+        "image": "https://i.ibb.co/Np9dFDz/The-Hitchhiker-s-Guide-to-the-Galaxy.jpg",
+        "name": "The Hitchhiker's Guide to the Galaxy",
+        "quantity": 100,
+        "author": "Douglas Adams",
+        "category": "Sci-Fi",
+        "description": "A comedic science fiction series follows the misadventures of Arthur Dent, an unwitting human who is rescued from Earth's destruction by an alien named Ford Prefect.",
+        "rating": 4,
+        "text": "In the beginning, the universe was created. This has made a lot of people very angry and been widely regarded as a bad move."
+    },
+    {
+        "image": "https://i.ibb.co/1ZmZYDr/Dune.jpg",
+        "name": "Dune",
+        "quantity": 150,
+        "author": "Frank Herbert",
+        "category": "Sci-Fi",
+        "description": "Set in the distant future amidst a feudal interstellar society, the story follows Paul Atreides as he and his family accept control of the desert planet Arrakis.",
+        "rating": 5,
+        "text": "Fear is the mind-killer. Fear is the little-death that brings total obliteration."
+    },
+    {
+        "image": "https://i.ibb.co/PTsJcNL/Neuromancer.jpg",
+        "name": "Neuromancer",
+        "quantity": 80,
+        "author": "William Gibson",
+        "category": "Sci-Fi",
+        "description": "A seminal cyberpunk novel that tells the story of Case, a washed-up computer hacker hired by a mysterious employer for one last job.",
+        "rating": 4,
+        "text": "The sky above the port was the color of television, tuned to a dead channel."
+    },
+    {
+        "image": "https://i.ibb.co/zQyVwvz/Foundation.jpg",
+        "name": "Foundation",
+        "quantity": 120,
+        "author": "Isaac Asimov",
+        "category": "Sci-Fi",
+        "description": "The first book in the Foundation series, which follows mathematician Hari Seldon as he predicts the fall of the Galactic Empire and establishes a plan to shorten the period of chaos to 1,000 years.",
+        "rating": 4,
+        "text": "Violence is the last refuge of the incompetent."
+    }
+]

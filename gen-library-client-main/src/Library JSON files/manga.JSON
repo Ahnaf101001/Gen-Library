@@ -1,0 +1,42 @@
+[
+    {
+        "image": "https://i.ibb.co/R6s4bwt/One-Piece.jpg",
+        "name": "One Piece",
+        "quantity": 100,
+        "author": "Eiichiro Oda",
+        "category": "Adventure",
+        "description": "Follow the adventures of Monkey D. Luffy and his pirate crew as they search for the ultimate treasure, the One Piece, in order to become the Pirate King.",
+        "rating": 4.8,
+        "text": "One Piece is one of the best-selling manga series of all time, known for its rich world-building, diverse cast of characters, and epic story arcs."
+    },
+    {
+        "image": "https://i.ibb.co/1rSzFnJ/Dragon-Ball.jpg",
+        "name": "Dragon Ball",
+        "quantity": 80,
+        "author": "Akira Toriyama",
+        "category": "Action",
+        "description": "Join Goku and his friends as they embark on adventures to find the Dragon Balls, powerful artifacts that can grant any wish, while facing powerful foes along the way.",
+        "rating": 4.5,
+        "text": "Dragon Ball is a seminal manga and anime series that has had a huge influence on popular culture worldwide, known for its iconic characters and memorable battles."
+    },
+    {
+        "image": "https://i.ibb.co/JFTqmtr/Naruto.jpg",
+        "name": "Naruto",
+        "quantity": 120,
+        "author": "Masashi Kishimoto",
+        "category": "Fantasy",
+        "description": "Follow the journey of Naruto Uzumaki, a young ninja with dreams of becoming the strongest ninja and leader of his village, as he faces challenges and foes on his path to greatness.",
+        "rating": 4.7,
+        "text": "Naruto is a beloved manga series that has captured the hearts of fans around the world with its compelling storylines, well-developed characters, and themes of friendship and perseverance."
+    },
+    {
+        "image": "https://i.ibb.co/SPF40SW/Bleach.png",
+        "name": "Bleach",
+        "quantity": 90,
+        "author": "Tite Kubo",
+        "category": "Supernatural",
+        "description": "Follow Ichigo Kurosaki, a teenager with the ability to see ghosts, as he becomes a Soul Reaper and battles evil spirits known as Hollows, while uncovering dark secrets about the spirit world.",
+        "rating": 4.6,
+        "text": "Bleach is a popular manga series known for its unique blend of action, supernatural elements, and intricate plot twists, keeping readers hooked with its thrilling battles and mysteries."
+    }
+]

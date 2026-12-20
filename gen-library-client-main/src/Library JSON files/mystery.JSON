@@ -1,0 +1,42 @@
+[
+    {
+        "image": "https://i.ibb.co/MkfYcvC/The-Great-Gatsby.jpg",
+        "name": "The Great Gatsby",
+        "quantity": 100,
+        "author": "F. Scott Fitzgerald",
+        "category": "Novel",
+        "description": "A classic novel depicting the Jazz Age in America.",
+        "rating": 4,
+        "text": "The Great Gatsby is a classic novel by F. Scott Fitzgerald, set in the roaring twenties. It follows the mysterious and wealthy Jay Gatsby's pursuit of Daisy Buchanan, exploring themes of love, wealth, and the American Dream."
+    },
+    {
+        "image": "https://i.ibb.co/8bvr6Lr/1984.png",
+        "name": "1984",
+        "quantity": 80,
+        "author": "George Orwell",
+        "category": "Sci-Fi",
+        "description": "A dystopian novel depicting a totalitarian regime.",
+        "rating": 5,
+        "text": "1984, written by George Orwell, presents a bleak vision of a future society ruled by a totalitarian government. It explores themes of surveillance, propaganda, and the erosion of individual freedom."
+    },
+    {
+        "image": "https://i.ibb.co/8mqjgMp/The-Catcher-in-the-Rye.jpg",
+        "name": "The Catcher in the Rye",
+        "quantity": 120,
+        "author": "J.D. Salinger",
+        "category": "Novel",
+        "description": "A coming-of-age novel set in the 1950s.",
+        "rating": 4,
+        "text": "The Catcher in the Rye, authored by J.D. Salinger, is a classic coming-of-age novel that follows Holden Caulfield's journey through New York City after being expelled from prep school. It explores themes of innocence, identity, and alienation."
+    },
+    {
+        "image": "https://i.ibb.co/fHGmD3G/To-Kill-a-Mockingbird.jpg",
+        "name": "To Kill a Mockingbird",
+        "quantity": 90,
+        "author": "Harper Lee",
+        "category": "Novel",
+        "description": "A powerful story of racial injustice and moral growth.",
+        "rating": 5,
+        "text": "To Kill a Mockingbird, written by Harper Lee, is a powerful novel set in the American South during the 1930s. Through the eyes of young Scout Finch, it explores themes of racial injustice, moral growth, and the loss of innocence."
+    }
+]
